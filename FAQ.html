@@ -1,0 +1,195 @@
+<!DOCTYPE HTML>
+
+<html>
+	<style>
+			/* Applying your requested background color */
+			body, #wrapper, #main {
+				background-color: #fac482 !important;
+			}
+
+			#header, section {
+				background-color: transparent !important;
+			}
+
+			/* FAQ Accordion Styles */
+			.faq-container {
+				margin: 2em 0;
+			}
+
+			.faq-item {
+				background: rgba(255, 255, 255, 0.2); /* Semi-transparent white to pop against orange */
+				margin-bottom: 1em;
+				border-radius: 4px;
+				overflow: hidden;
+				border: 1px solid rgba(0,0,0,0.1);
+			}
+
+			.faq-question {
+				padding: 1.5em;
+				cursor: pointer;
+				font-weight: 700;
+				font-family: "Roboto Slab", serif;
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				transition: background 0.3s ease;
+			}
+
+			.faq-question:hover {
+				background: rgba(255, 255, 255, 0.4);
+			}
+
+			.faq-question::after {
+				content: '\f078'; /* FontAwesome Down Arrow */
+				font-family: 'Font Awesome 5 Free';
+				font-weight: 900;
+				font-size: 0.8em;
+				transition: transform 0.3s ease;
+			}
+
+			.faq-item.active .faq-question::after {
+				transform: rotate(-180deg);
+			}
+
+			.faq-answer {
+				max-height: 0;
+				overflow: hidden;
+				transition: max-height 0.3s ease-out;
+				background: rgba(255, 255, 255, 0.1);
+			}
+
+			.faq-answer-content {
+				padding: 1.5em;
+				border-top: 1px solid rgba(0,0,0,0.05);
+			}
+            
+            .faq-item.active .faq-answer {
+                max-height: 500px; /* Adjust as needed for long answers */
+            }
+		</style>
+	<head>
+		<title>INSC 589 Web Design</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+
+							<!-- Header -->
+							
+
+	<header id="header">
+									<a href="index.html" class="logo">
+										<img src="images/webdesign.png" alt="Logo" style="height: 40px;" />
+									</a>
+								</header>
+
+								</header>
+
+							<!-- Content -->
+								
+											<section>
+						<header class="main">
+							<h1>Frequently Asked Questions</h1>
+						</header>
+
+						<div class="faq-container">
+
+							<div class="faq-item">
+								<div class="faq-question">What is Web Design?</div>
+								<div class="faq-answer">
+									<div class="faq-answer-content">
+										<p>Web design is the planning and creation of websites.</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="faq-item">
+								<div class="faq-question">How do I get started with HTML?</div>
+								<div class="faq-answer">
+									<div class="faq-answer-content">
+										<p>Visit our resources page for links to great websites for learning HTML, Information Architecture, and Web Design.</p>
+									</div>
+								</div>
+							</div>
+
+							<div class="faq-item">
+								<div class="faq-question">Is INSC 589 availiable online?</div>
+								<div class="faq-answer">
+									<div class="faq-answer-content">
+										<p>Yes, this web design course is part of the College of Communication and Infromation at the University of Tennessee Knoxville. Visit our resources page to learn more!</p>
+									</div>
+								</div>
+							</div>
+
+						</div>
+</div>
+</div>
+					</section>
+
+
+
+				<!-- Sidebar -->
+					<div id="sidebar">
+						<div class="inner">
+
+							
+							<!-- Menu -->
+								<nav id="menu">
+									<header class="major">
+										<h2>Menu</h2>
+									</header>
+									<ul>
+					
+
+
+
+
+
+
+
+										<li><a href="index.html">Homepage</a></li>
+										<li><a href="course.html">About Web Design</a></li>
+										<li><a href="instructor.html">About the Instructor</a></li>
+												<li><a href="cci.html">About the College</a></li>
+												<li><a href="syllabus.html">Syllabus</a></li>
+												<li><a href="modules.html">Modules</a></li>
+												<li><a href="resources.html">Resources</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="FAQ.html">FAQ</a></li>
+											
+								</nav>
+
+						
+
+							
+
+						</div>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+	<script>
+			document.querySelectorAll('.faq-question').forEach(question => {
+				question.addEventListener('click', () => {
+					const item = question.parentElement;
+					item.classList.toggle('active');
+				});
+			});
+		</script>
+
+	</body>
+</html>

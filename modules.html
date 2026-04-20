@@ -1,0 +1,267 @@
+<!DOCTYPE HTML>
+
+<html>
+	<head>
+		<title>INSC 589 Web Design</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+<style>
+
+  body, #wrapper, #main {
+    background-color: #fac482 !important;
+  }
+
+  #header, section {
+    background-color: transparent !important;
+  }
+
+  .module-container{
+    margin:2em 0;
+  }
+
+  .module-item{
+    background: rgba(255,255,255,0.2);
+    margin-bottom:1em;
+    border-radius:4px;
+    overflow:hidden;
+    border:1px solid rgba(0,0,0,0.1);
+  }
+
+  .module-title{
+    padding:1.5em;
+    cursor:pointer;
+    font-weight:700;
+    font-family:"Roboto Slab", serif;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:background .3s ease;
+  }
+
+  .module-title:hover{
+    background: rgba(255,255,255,0.4);
+  }
+
+  .module-title::after{
+    content:'▼';
+    font-size:.8em;
+    transition:transform .3s ease;
+  }
+
+  .module-item.active .module-title::after{
+    transform:rotate(-180deg);
+  }
+
+  .module-content{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .3s ease-out;
+    background: rgba(255,255,255,0.1);
+  }
+
+  .module-content-inner{
+    padding:1.5em;
+  }
+
+  .module-item.active .module-content{
+    max-height:500px;
+  }
+
+</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+
+							<!-- Header -->
+					
+
+	<header id="header">
+									<a href="index.html" class="logo">
+										<img src="images/webdesign.png" alt="Logo" style="height: 40px;" />
+									</a>
+								</header>
+
+
+							<!-- Content -->
+<header class="main">
+            <h1>Course Modules</h1>
+          </header>
+									<div class="container">
+	<section>
+            <div class="module-item">
+              <div class="module-title">Module 0 – Introduction to the Course</div>
+              <div class="module-content">
+                <div class="module-content-inner">
+                  <ul>
+                    <li>Course Overview</li>
+                    <li>Syllabus Review</li>
+                    <li>Expectations</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+  <div class="module-item">
+              <div class="module-title">Module 1 – Introduction to Web Design</div>
+              <div class="module-content">
+                <div class="module-content-inner">
+                  <ul>
+                    <li>Basics of Web Design</li>
+                    <li>HTML Introduction</li>
+                    <li>Extra Credit Assignment</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+ <div class="module-item">
+              <div class="module-title">Module 2 – Design Planning & Evaluation</div>
+              <div class="module-content">
+                <div class="module-content-inner">
+                  <ul>
+                    <li>Website Planning</li>
+                    <li>User Needs</li>
+                    <li>Assignment #1 – Website Critique</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+ <div class="module-item">
+              <div class="module-title">Module 3 – Design Elements</div>
+              <div class="module-content">
+                <div class="module-content-inner">
+                  <ul>
+                    <li>Typography</li>
+                    <li>Color Theory</li>
+                    <li>Assignment #2 – Create a Website</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+ <div class="module-item">
+              <div class="module-title">Module 4 – Web Development Tools</div>
+              <div class="module-content">
+                <div class="module-content-inner">
+                  <ul>
+                    <li>Code Editors</li>
+                    <li>Developer Tools</li>
+                    <li>Extra Credit Assignment</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+<div class="module-item">
+              <div class="module-title">Module 5 – Website Assessment & Usability</div>
+              <div class="module-content">
+                <div class="module-content-inner">
+                  <ul>
+                    <li>Usability Testing</li>
+                    <li>Accessibility</li>
+                    <li>Assignment #3 – Usability Evaluation</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+ <div class="module-item">
+              <div class="module-title">Module 6 – Website Testing & Visibility</div>
+              <div class="module-content">
+                <div class="module-content-inner">
+                  <ul>
+                    <li>Website Testing</li>
+                    <li>SEO Basics</li>
+                    <li>Extra Credit Assignment</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+ <div class="module-item">
+              <div class="module-title">Module 7 – Future Trends & Web Analytics</div>
+              <div class="module-content">
+                <div class="module-content-inner">
+                  <ul>
+                    <li>Web Analytics</li>
+                    <li>Tracking Performance</li>
+                    <li>Extra Credit Assignment</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            </div>
+            </div>
+            </div>
+
+        </section>
+
+
+
+
+   
+
+
+
+				<!-- Sidebar -->
+					<div id="sidebar">
+						<div class="inner">
+
+							
+							<!-- Menu -->
+								<nav id="menu">
+									<header class="major">
+										<h2>Menu</h2>
+									</header>
+									<ul>
+			
+
+
+
+
+
+
+
+										<li><a href="index.html">Homepage</a></li>
+										<li><a href="course.html">About Web Design</a></li>
+										<li><a href="instructor.html">About the Instructor</a></li>
+												<li><a href="cci.html">About the College</a></li>
+												<li><a href="syllabus.html">Syllabus</a></li>
+												<li><a href="modules.html">Modules</a></li>
+												<li><a href="resources.html">Resources</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="FAQ.html">FAQ</a></li>
+											
+								</nav>
+
+						
+
+						
+
+						</div>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+  <script>
+
+  document.querySelectorAll('.module-title').forEach(title => {
+    title.addEventListener('click', () => {
+      const item = title.parentElement;
+      item.classList.toggle('active');
+    });
+  });
+
+</script>
+
+	</body>
+</html>
